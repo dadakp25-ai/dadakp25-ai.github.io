@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dada Khalandar Puletipalli — AI Software Engineer</title>
+  <meta name="description" content="Dada Khalandar Puletipalli — AI Software Engineer specializing in GenAI, Agentic AI, RAG pipelines and MLOps." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta property="og:title" content="Dada Khalandar Puletipalli — AI Software Engineer" />
+  <meta property="og:description" content="GenAI · Agentic AI · RAG · MLOps. Shipping to Hugging Face production LLM infrastructure." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <!-- animated background blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta">Get in touch</a>
+    <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__main">
+        <h1 class="hero__title">
+          <span class="line" data-anim="open"><span>Dada&nbsp;Khalandar</span></span>
+          <span class="line" data-anim="open"><span>Puletipalli<em>.</em></span></span>
+        </h1>
+        <p class="hero__role" data-anim="rise">AI Software Engineer</p>
+        <p class="hero__lede" data-anim="rise">
+          Specializing in generative and agentic AI. I design multi-agent systems and
+          retrieval-augmented applications, fine-tune large language models with techniques
+          like LoRA and QLoRA, and build the full-stack MLOps that takes them reliably to
+          production across AWS, Azure and GCP.
+        </p>
+        <div class="hero__actions" data-anim="rise">
+          <a href="#projects" class="tlink">View projects</a>
+          <a href="https://www.linkedin.com/in/dada-khalandar-p-43065120a/" target="_blank" rel="noopener" class="tlink">LinkedIn ↗</a>
+          <a href="https://github.com/dadakp25-ai" target="_blank" rel="noopener" class="tlink">GitHub ↗</a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="tlink">Resume ↗</a>
+        </div>
+      </div>
+      <aside class="hero__side" data-anim="rise">
+        <p class="hero__tagline">Building intelligent systems with <em>AI</em>.</p>
+        <ul class="hero__focus">
+          <li>Generative &amp; Agentic AI</li>
+          <li>RAG &amp; Vector Search</li>
+          <li>LLM Fine-Tuning</li>
+          <li>LLMOps &amp; Observability</li>
+          <li>Secure AI Engineering</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>LangGraph</span><span>•</span><span>Hugging Face</span><span>•</span><span>PEFT / LoRA / QLoRA</span><span>•</span>
+        <span>Pinecone</span><span>•</span><span>FastAPI</span><span>•</span><span>RAGAS</span><span>•</span>
+        <span>Kubernetes</span><span>•</span><span>OpenTelemetry</span><span>•</span>
+        <span>LangGraph</span><span>•</span><span>Hugging Face</span><span>•</span><span>PEFT / LoRA / QLoRA</span><span>•</span>
+        <span>Pinecone</span><span>•</span><span>FastAPI</span><span>•</span><span>RAGAS</span><span>•</span>
+        <span>Kubernetes</span><span>•</span><span>OpenTelemetry</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="stats stats--top">
+        <div class="stat" data-anim="rise"><span class="stat__big">Agentic AI</span><span class="stat__l">Multi-agent systems with memory &amp; reasoning</span></div>
+        <div class="stat" data-anim="rise"><span class="stat__big">Fine-Tuning</span><span class="stat__l">PEFT, LoRA, QLoRA &amp; DPO at scale</span></div>
+        <div class="stat" data-anim="rise"><span class="stat__big">RAG Systems</span><span class="stat__l">Retrieval apps with hybrid search &amp; reranking</span></div>
+        <div class="stat" data-anim="rise"><span class="stat__big">LLMOps</span><span class="stat__l">Evals, observability &amp; reliable deployments</span></div>
+        <div class="stat" data-anim="rise"><span class="stat__big">Secure by Design</span><span class="stat__l">Security-first engineering across the stack</span></div>
+      </div>
+
+      <div class="section__grid">
+        <p class="section__label" data-anim="rise">01 — About</p>
+        <div class="about">
+          <h2 class="about__lead" data-anim="lines">
+            I design and ship <span>AI systems end to end</span> — from intelligent agents and
+            retrieval pipelines to the fine-tuning and MLOps that carry them into production.
+          </h2>
+          <div class="about__cols">
+            <p data-anim="rise">
+              I contribute Parameter-Efficient Fine-Tuning (PEFT) with LoRA, QLoRA and DPO to
+              open-source libraries — Transformers, PEFT, Accelerate — used by millions of
+              developers. My focus is agentic AI, retrieval pipelines and production LLMOps.
+            </p>
+            <p data-anim="rise">
+              An <strong>MS in Cyber Security</strong> brings a security-first engineering
+              discipline that's rare among AI specialists — from RBAC and prompt safety to
+              responsible-AI guardrails at scale.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section" id="expertise">
+      <div class="section__grid">
+        <p class="section__label" data-anim="rise">02 — Expertise</p>
+        <div class="expertise">
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>AI / ML &amp; GenAI</h3>
+            <p>LLMs · Agentic AI · Multi-Agent Orchestration · RAG Pipelines · PEFT / LoRA / QLoRA / DPO · NLP · Prompt Engineering · Structured Output · Model Evaluation</p>
+          </div></div>
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>Agentic Frameworks &amp; LLMs</h3>
+            <p>LangChain (LCEL) · LangGraph · LlamaIndex · CrewAI · PydanticAI · MCP · Function Calling · ReAct · Llama 3 · Mistral · OpenAI · Anthropic Claude</p>
+          </div></div>
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>RAG &amp; Vector Databases</h3>
+            <p>Pinecone · Qdrant · pgvector · FAISS · Weaviate · Hybrid Search (BM25 + vector) · Chunking · Reranking · Embeddings</p>
+          </div></div>
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>Eval &amp; Observability</h3>
+            <p>LangSmith · Langfuse · RAGAS · DeepEval · Weights &amp; Biases · OpenTelemetry · Grafana · vLLM · TGI · Drift Detection</p>
+          </div></div>
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>Backend, MLOps &amp; Cloud</h3>
+            <p>Python · FastAPI · asyncio · Pydantic · PostgreSQL · Redis · Docker · Kubernetes · CI/CD · Terraform · MLflow · AWS · Azure · GCP</p>
+          </div></div>
+          <div class="exp-row" data-anim="open"><div class="exp-row__inner">
+            <h3>Security &amp; Governance</h3>
+            <p>DevSecOps · RBAC · Responsible AI · Prompt Safety · API Security · Data Privacy · PyTorch · Scikit-learn</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section__grid">
+        <p class="section__label" data-anim="rise">03 — Experience</p>
+        <div class="experience">
+          <article class="job" data-anim="open"><div class="job__inner">
+            <div class="job__head">
+              <h3>AI Software Engineer</h3>
+              <span class="job__co">Hugging Face</span>
+              <span class="job__yr">Dec 2024 — Present</span>
+            </div>
+            <ul>
+              <li>Shipped Hub API search ranking, dataset access controls and model-card versioning benefiting 500K+ models and 100K+ datasets.</li>
+              <li>Contributed PEFT / LoRA / QLoRA &amp; DPO optimizations to the open-source PEFT library, cutting fine-tuning compute time by 30%.</li>
+              <li>Rebuilt auto-scaling with GPTQ quantization and bitsandbytes, reducing inference latency by 22%.</li>
+              <li>Built an LLMOps observability stack (OpenTelemetry, Langfuse, Redis, RAGAS), accelerating CI/CD release cycles by 25%.</li>
+              <li>Designed responsible-AI guardrails with RBAC and prompt safety for 50,000+ daily active users.</li>
+            </ul>
+          </div></article>
+
+          <article class="job" data-anim="open"><div class="job__inner">
+            <div class="job__head">
+              <h3>Machine Learning Engineer</h3>
+              <span class="job__co">Cognizant</span>
+              <span class="job__yr">Jul 2022 — Jul 2023</span>
+            </div>
+            <ul>
+              <li>Delivered 3 end-to-end ML projects (churn prediction, demand forecasting) with 18% accuracy gains and 25% better data quality.</li>
+              <li>Built a document-intelligence system with NLP, LangChain (LCEL), FastAPI and hybrid search — cutting review time by 35%.</li>
+              <li>Standardized Docker/Kubernetes manifests and Terraform-provisioned AWS infra across 4 workstreams, cutting release time 15%.</li>
+              <li>Built real-time Grafana drift/latency dashboards and piloted LLM workflow automation, cutting ticket handling 20%.</li>
+            </ul>
+          </div></article>
+
+          <article class="job" data-anim="open"><div class="job__inner">
+            <div class="job__head">
+              <h3>Software Developer</h3>
+              <span class="job__co">Freshworks</span>
+              <span class="job__yr">Aug 2021 — Jun 2022</span>
+            </div>
+            <ul>
+              <li>Built Python REST APIs and webhook integrations for Freshdesk (60K+ customers), improving response time 20%.</li>
+              <li>Containerized 3 marketplace apps connecting Freshdesk to Salesforce, Slack and Jira — cutting manual effort 25%.</li>
+              <li>Integrated an NLP intent-classification chatbot into Freshchat, deflecting 30% of Tier-1 tickets.</li>
+            </ul>
+          </div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__grid">
+        <p class="section__label" data-anim="rise">04 — Projects</p>
+        <div class="work">
+          <article class="project" data-anim="open"><div class="project__inner">
+            <span class="project__tag">Agentic RAG</span>
+            <h3>Agentic RAG Document Intelligence System</h3>
+            <p>A production agentic RAG system: LangGraph stateful orchestration with persistent agent memory for multi-session workflows, Pinecone vector store, hybrid search (BM25 + vector), Pydantic structured outputs and ReAct reasoning loops. Deployed via Docker &amp; Kubernetes and validated with RAGAS faithfulness metrics — reducing document search effort by 40%.</p>
+            <div class="project__stack"><span>LangGraph</span><span>LangChain</span><span>Pinecone</span><span>FastAPI</span><span>RAGAS</span></div>
+          </div></article>
+
+          <article class="project" data-anim="open"><div class="project__inner">
+            <span class="project__tag">LLMOps</span>
+            <h3>AI-Powered Anomaly Detection &amp; LLMOps Monitoring</h3>
+            <p>Real-time anomaly detection with ML models, OpenTelemetry-instrumented Grafana dashboards for LLM endpoint monitoring, and model-drift detection — decreasing mean incident response time by 35%.</p>
+            <div class="project__stack"><span>Python</span><span>Grafana</span><span>OpenTelemetry</span><span>ML</span></div>
+          </div></article>
+        </div>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="section__grid edu-block">
+        <p class="section__label" data-anim="rise">Education</p>
+        <div class="edu">
+          <div class="edu__item" data-anim="open"><div class="edu__inner">
+            <h3>M.S. — Cyber Security</h3>
+            <p>University of Central Missouri · May 2025</p>
+          </div></div>
+          <div class="edu__item" data-anim="open"><div class="edu__inner">
+            <h3>B.E. — Computer Science</h3>
+            <p>KL University, India · Apr 2023</p>
+          </div></div>
+          <div class="edu__item" data-anim="open"><div class="edu__inner">
+            <h3>Certifications</h3>
+            <p>Azure AI Fundamentals · Azure Fundamentals · AWS Academy Cloud Foundations</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="section__label" data-anim="rise">05 — Contact</p>
+      <h2 class="contact__title" data-anim="lines">
+        Let's build something <em>intelligent</em> together.
+      </h2>
+      <p class="contact__lede" data-anim="rise">Open to AI Engineering roles. My inbox is always open.</p>
+      <button type="button" class="contact__mail" id="email-btn" data-anim="rise">Show Email</button>
+      <div class="contact__row" data-anim="rise">
+        <span class="contact__loc">Charlotte, NC · USA</span>
+        <a href="https://www.linkedin.com/in/dada-khalandar-p-43065120a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/dadakp25-ai" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Dada Khalandar Puletipalli</span>
+    <span>Designed &amp; built with care.</span>
+  </footer>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
